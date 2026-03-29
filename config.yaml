@@ -1,0 +1,13 @@
+remote:
+  host: www.dmfufu.com
+  port: 22
+  username: fufu
+  password: '2018'
+  key_path: ''
+image:
+  remote_dir: ~/ssh_clipboard_images/
+  filename_prefix: clip
+hotkey:
+  trigger: ctrl+alt+v
+general:
+  auto_start: false

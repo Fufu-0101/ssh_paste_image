@@ -1,0 +1,7 @@
+paramiko
+Pillow
+pynput
+pystray
+pywin32
+PyYAML
+pyinstaller

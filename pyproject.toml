@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-image"
+version = "0.1.0"
+description = "Windows clipboard image uploader for remote macOS hosts over SSH"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "paramiko",
+    "Pillow",
+    "pynput",
+    "pystray",
+    "pywin32",
+    "PyYAML",
+]
+authors = [
+    { name = "Fufu" },
+]
+
+[project.scripts]
+ssh-image = "main:main"
+clip2remote = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
